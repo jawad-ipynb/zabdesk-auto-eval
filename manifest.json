@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "ZabDesk Teacher Evaluation Filler",
+  "version": "1.0",
+  "description": "Fills all pending teacher evaluation forms with answers you choose.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "ZabDesk Evaluation Filler" },
+  "content_scripts": [
+    { "matches": ["https://zabdesk.szabist-isb.edu.pk/*"], "js": ["override.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://zabdesk.szabist-isb.edu.pk/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ]
+}

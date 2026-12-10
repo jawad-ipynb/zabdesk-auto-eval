@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+ body{font:13px Arial;width:320px;padding:12px}
+ label{display:block;margin-top:8px;font-weight:bold}
+ input[type=text],textarea{width:100%;box-sizing:border-box;font-family:monospace}
+ button{margin-top:12px;padding:8px 14px;cursor:pointer}
+ small{color:#555}
+</style></head>
+<body>
+<h3>ZabDesk Evaluation Filler</h3>
+<small>A = Strongly Agree, B = Agree, C = Disagree, D = Strongly Disagree</small>
+<label>Instructor questions (14 letters)</label>
+<input type="text" id="instructor" maxlength="14">
+<label>Course questions (4 letters)</label>
+<input type="text" id="course" maxlength="4">
+<label>Comment</label>
+<textarea id="comment" rows="3"></textarea>
+<label><input type="checkbox" id="autoSubmit"> Submit automatically (otherwise I click NEXT myself)</label>
+<button id="start">Start on this page</button>
+<button id="stop">Stop</button>
+<p id="msg"></p>
+<script src="popup.js"></script>
+</body></html>
